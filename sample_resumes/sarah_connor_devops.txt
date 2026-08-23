@@ -1,0 +1,20 @@
+Sarah Connor
+Email: sarah.connor@cloudops.net | Phone: (555) 999-1234 | Austin, TX
+
+SUMMARY
+DevOps Lead & Infrastructure Engineer with 5 years of experience in cloud native architecture, Kubernetes orchestration, Infrastructure as Code, and CI/CD pipeline automation.
+
+SKILLS
+- Cloud & Infrastructure: AWS, Docker, Kubernetes, Terraform, Linux, Prometheus, Grafana
+- Automation & Code: Python, Bash, CI/CD, Git, YAML
+
+EXPERIENCE
+DevOps Lead | CloudShield Infrastructure | 2021 – Present
+- Automated multi-region AWS cloud deployments using Terraform and Kubernetes (EKS).
+- Integrated security scanning and automated testing into GitLab CI/CD pipelines.
+
+Infrastructure Engineer | DataScale Ops | 2019 – 2021
+- Configured Linux servers, Docker containers, and Prometheus metrics monitoring.
+
+EDUCATION
+B.S. in Computer Engineering | University of Texas at Austin | 2015 – 2019

@@ -1,0 +1,21 @@
+Alex Chen
+Email: alex.chen@webdev.com | Phone: (555) 345-6789 | Seattle, WA
+
+SUMMARY
+Creative Frontend Developer with 3 years of experience crafting responsive web interfaces, interactive animations, and accessible UI designs with React, Vue.js, and CSS.
+
+TECHNICAL SKILLS
+- Languages & Core: JavaScript, TypeScript, HTML5, CSS3, Sass
+- Frameworks: React, Vue.js, Vite, TailwindCSS
+- Tools: Git, Figma, Jest
+
+EXPERIENCE
+Frontend Developer | WebCraft Studio | 2021 – Present
+- Built 15+ responsive marketing websites and web apps using React and CSS modules.
+- Collaborated with product designers to implement pixel-perfect Figma designs.
+
+Junior Web Developer | Digital Pulse | 2020 – 2021
+- Maintained legacy frontend components and resolved cross-browser compatibility issues.
+
+EDUCATION
+Bachelor of Arts in Interactive Media | University of Washington | 2016 – 2020

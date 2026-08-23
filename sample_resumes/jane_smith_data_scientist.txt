@@ -1,0 +1,25 @@
+Jane Smith
+Email: jane.smith@ai-domain.org | Phone: (555) 876-5432 | Boston, MA
+GitHub: github.com/janesmith-ai | Portfolio: janesmith-ml.io
+
+SUMMARY
+Lead Data Scientist & Machine Learning Specialist with 5+ years of experience specializing in NLP, Large Language Models (LLM), and predictive analytics. Published researcher with expertise in PyTorch, TensorFlow, and Python data science pipelines.
+
+CORE COMPETENCIES
+- AI & ML: PyTorch, TensorFlow, Scikit-Learn, Deep Learning, NLP, Transformers, LLM Prompt Engineering, RAG
+- Data & Analytics: Python, SQL, Pandas, NumPy, SciPy, Matplotlib, Spark
+- Engineering: Docker, Fastify/FastAPI, Git, AWS S3, Linux, REST API
+
+EXPERIENCE
+Lead Data Scientist | AI Innovations Lab | 2022 – Present
+- Fine-tuned open-source Transformer LLMs for specialized domain classification, achieving 94% accuracy.
+- Built scalable automated RAG pipeline using PyTorch, Sentence-Transformers, and Vector DBs.
+- Managed end-to-end data processing pipelines using Python, SQL, and Pandas.
+
+Data Scientist | DataInsights Co. | 2019 – 2022
+- Engineered predictive customer churn model in Scikit-Learn saving $1.2M annually.
+- Extracted insights from 50TB unstructured datasets using Python and SQL.
+
+EDUCATION
+Master of Science in Data Science & Artificial Intelligence | MIT | 2017 – 2019
+Bachelor of Science in Applied Mathematics | Boston University | 2013 – 2017
